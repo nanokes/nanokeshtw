@@ -1,52 +1,30 @@
 <div align="center">
-  <img src="Gavin.png" alt="Nanokeshtw Avatar" style="border-radius: 10px;" height="200px"></img>
-  
-  # Hey There, I'm Gavin :wave:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=888888&center=true&vCenter=true&width=440&lines=%24+whoami;nanokes+%E2%80%94+Gavin%2C+backend+engineer;%24+cat+status.txt;CS+student+%40+Suffolk+University%2C+Boston" alt="typing banner" />
 </div>
-
-I'm a software engineering student at the Rochester Institute of Technology and co-founder of Eventify Apps. <sup><sub>I am also a proud rustacean 🦀<sub></sup>
-
-![Rust Compile Error](rust_error.png)
-
-## About Me :metal:
-
-```rust
-fn main() {
-  let location: Location = "Rochester, NY 🇺🇸".into();
-  let experience: u8 = parse_experience!("3+ years 👨‍💻");
-  let contact: Contact = Contact::Email("nanokeshtw@gmail.com 📫");
-
-  println!(
-    "Location: {}\nExperience: {}\nContact: {}",
-    location.into(),
-    experience,
-    contact.inner()
-  );
-}
-```
-
-I am a software engineering student and social entrepreneur who loves to learn and to live life! :sunflower:
-
-- :seedling: Proficient in Rust, Typescript, Python, React, Svelte, and currently learning Elixir.
-- :book: Studying Software Engineering at the Rochester Institute of Technology.
-- :earth_americas: Passionate about leveraging technology for social impact and improving access to education.
-- :art: In my free time, I enjoy coding, solving puzzles, and exploring the great outdoors.
-
-## My Skills :briefcase:
-
-![Languages](https://skillicons.dev/icons?i=rust,py,ts,nodejs,java,mysql&perline=6)
-![Frameworks and etc](https://skillicons.dev/icons?i=svelte,react,scss,bash,,&perline=6)
-![Tooling](https://skillicons.dev/icons?i=git,github,pnpm,aws,netlify,&perline=6)
-![Environment](https://skillicons.dev/icons?i=vscodium,figma,linux,,,&perline=6)
-
-## Reach Out
-
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nanokeshtw@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gavin-noktes)
-[![StackOverflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/16148344/nanokeshtw)
-
 ---
-
-With The Ferosity Of :worm:
-
-- [x] Gavin Noktes
+ 
+### about
+ 
+CS student at Suffolk University (Boston), graduating spring 2027.
+Backend-leaning, currently deep in Rust/Axum and figuring out where ML infra fits into that.
+ 
+```
+$ cat interests.txt
+backend systems, ML infrastructure, edtech
+```
+ 
+### stack
+ 
+**Languages** — Rust, Python, TypeScript
+**Backend** — Axum, Node, MongoDB, MySQL
+**Frontend** — Svelte, React
+**ML / tooling** — PyTorch, Hugging Face
+ 
+### projects
+ 
+<!-- pin 2-3 repos here once you've picked them -->
+- `project-name` — one line on what it does
+- `project-name` — one line on what it does
+### elsewhere
+ 
+[LinkedIn](#) · [Portfolio](#)
