@@ -1,26 +1,29 @@
 <div align="center">
 <img src="nanokes_at_pc.png" alt="banner" width="260" />
 
-### hey, I'm Gavin — nanokes
+### :wave: What's up? I'm Gav
 </div>
 
 ---
 
 ### about
 
-CS student at Suffolk University (Boston), graduating spring 2027.
-Backend-leaning, currently deep in Rust/Axum and figuring out where ML infra fits into that.
+Currently a CS student at in Boston, graduating spring 2027.
+Backend-leaning, currently deep into the Rust ecosystem learning backend systems and ML infrastructure.
 
 ```
-$ cat interests.txt
-backend systems, ML infrastructure, edtech
+$ cat me.txt
+Absolutely no clue what I'm doing just figuring it out
 ```
 
 ### stack
 
 **Languages** — Rust, Python, TypeScript
+
 **Backend** — Axum, Node, MongoDB, MySQL
+
 **Frontend** — Svelte, React
+
 **ML / tooling** — PyTorch, Hugging Face
 
 ### projects
@@ -31,4 +34,4 @@ backend systems, ML infrastructure, edtech
 
 ### elsewhere
 
-[LinkedIn](#) · [Portfolio](#)
+[LinkedIn](https://www.linkedin.com/in/gavin-noktes) · [Portfolio](#)
